@@ -1,0 +1,12 @@
+# compiled java files
+*.class
+
+# python cache
+__pycache__/
+*.pyc
+
+# personal puzzle inputs (AoC asks not to share them)
+input.txt
+
+# vscode
+.vscode/
