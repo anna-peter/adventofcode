@@ -5,10 +5,11 @@ the real puzzle input (`input.txt`) and the example from the puzzle text (`test.
 
 ## Starting a new day
 
-From this folder, in PowerShell:
+From this folder:
 
 ```
-.\new-day.ps1 2
+./new-day.sh 2       # Mac / Linux
+.\new-day.ps1 2      # Windows (PowerShell)
 ```
 
 That copies the templates into `dec2/` and creates empty `input.txt` / `test.txt`.
@@ -23,5 +24,5 @@ Or from the terminal, inside this folder:
 
 ```
 java dec1/dec1.java
-python dec1/dec1.py
+python3 dec1/dec1.py   # on Windows: python dec1/dec1.py
 ```
